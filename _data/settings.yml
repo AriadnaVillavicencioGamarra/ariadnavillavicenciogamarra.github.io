@@ -2,6 +2,7 @@ menu:
 - {name: 'home', url: ''}
 - {name: 'research', url: '/research'}
 - {name: 'academic presentations', url: '/academicpresentations'}
+- {name: 'projects', url: '/projects'}
 - {name: 'cv', url: '/cv'}
 
 social:
